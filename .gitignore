@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+data/*.parquet
+data/bronze/
+data/silver/
+data/gold/
+logs/
+*.pyc
+.env
+.DS_Store
